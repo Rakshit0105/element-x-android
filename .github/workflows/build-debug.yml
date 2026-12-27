@@ -17,4 +17,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: element-x-share-debug
-          path: app/build/outputs/apk/fDroid/debug/*.apk
+          path: app/build/outputs/apk/**/*.apk
