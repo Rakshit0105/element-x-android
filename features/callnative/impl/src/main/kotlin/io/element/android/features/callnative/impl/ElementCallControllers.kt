@@ -155,6 +155,7 @@ class DefaultElementCallControllers(
 
     private suspend fun options() = ElementCallOptions(
         logging = loggingConfiguration(),
+        isScreenSharingEnabled = true,
         // Shows the call's developer options (tile stats) in its Preferences sheet.
         isDeveloperModeEnabled = appPreferencesStore.isDeveloperModeEnabledFlow().first(),
         notification = ElementCallNotificationConfig(
