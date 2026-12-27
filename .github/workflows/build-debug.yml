@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
-      - name: Build F-Droid Debug APK
+      - name: Build F-Droid Debug APK (screen sharing enabled)
         run: ./gradlew :app:assembleFDroidDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
